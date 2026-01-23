@@ -68,5 +68,3 @@ I'm a passionate **Software Engineer** who enjoys building scalable **web applic
 ![Animation](https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif)
 
 Thanks for visiting my profile! Feel free to connect and explore my work 🚀
-
-Just tell me 👍
