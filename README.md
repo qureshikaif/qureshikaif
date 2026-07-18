@@ -1,7 +1,7 @@
 <h1 align="center">Hi there 👋, I'm Kaif Qureshi</h1>
 
 <p align="center">
-  <em>Full Stack Developer · Ships apps to real humans · Yes, that's a cat on my profile 🐱</em>
+  <em>Full Stack Developer · Building scalable web & mobile applications with React, Next.js & React Native</em>
 </p>
 
 <p align="center">
