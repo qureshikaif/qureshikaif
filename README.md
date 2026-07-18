@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=560&lines=Full+Stack+Developer;React+%C2%B7+Next.js+%C2%B7+React+Native+%C2%B7+Node.js;Powered+by+coffee%2C+music%2C+and+questionable+sleep;git+push+--force+(just+kidding...+mostly)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;React+%C2%B7+Next.js+%C2%B7+React+Native+%C2%B7+Node.js;Powered+by+coffee%2C+music+%26+questionable+sleep;git+push+--force+(just+kidding...+mostly)" alt="Typing SVG" />
   </a>
 </p>
 
