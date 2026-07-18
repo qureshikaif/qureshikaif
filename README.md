@@ -1,33 +1,31 @@
 <h1 align="center">Hi there 👋, I'm Kaif Qureshi</h1>
 
 <p align="center">
-  <em>Full Stack Developer · Professional cat photo enthusiast · Occasionally ships bugs on purpose so QA feels useful</em>
+  <em>Full Stack Developer · Ships apps to real humans · Yes, that's a cat on my profile 🐱</em>
 </p>
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=560&lines=Full+Stack+Developer+%F0%9F%90%B1;React+%C2%B7+Next.js+%C2%B7+React+Native+%C2%B7+Node.js;Powered+by+coffee%2C+cats%2C+and+questionable+sleep;git+push+--force+(just+kidding...+mostly)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=560&lines=Full+Stack+Developer;React+%C2%B7+Next.js+%C2%B7+React+Native+%C2%B7+Node.js;Powered+by+coffee%2C+music%2C+and+questionable+sleep;git+push+--force+(just+kidding...+mostly)" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=qureshikaif&color=blueviolet&style=flat-square&label=Humans+%2B+cats+who+visited" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=qureshikaif&color=blueviolet&style=flat-square&label=Profile+views" alt="Profile views" />
 </p>
 
 ---
 
-## 🐱 About Me
+## 👨‍💻 About Me
 
 I'm a **Full Stack Developer** with 2+ years of shipping real web & mobile apps that live on the **App Store** and **Google Play** — not just on my localhost.
 
 - 🧑‍💻 Currently building full-stack things at **Zenithflow Tech**
-- 🤖 Big on **AI automation** — Claude Code plugins & Mastra workflows that build websites while I pet my cat
+- 🤖 Big on **AI automation** — Claude Code plugins & Mastra workflows that build websites so I don't have to
 - 🌱 Living in the **Next.js / MERN / React Native (Expo)** ecosystem
 - 📫 Reach me: **[kaifqureshi.dev@gmail.com](mailto:kaifqureshi.dev@gmail.com)**
-- 🐾 Fun fact: my code review process involves a cat walking across the keyboard. If it compiles, we ship.
-- 🎵 Also can't go a single day without music
-
-> _My cat has knocked more things off my desk than I've pushed to `main`. We're both learning._
+- 🎵 Can't go a single day without music
+- ⚡ Fun fact: I picked a cat as my profile pic and have zero regrets
 
 ---
 
@@ -49,7 +47,7 @@ I'm a **Full Stack Developer** with 2+ years of shipping real web & mobile apps 
 
 ---
 
-## 🔥 My Stats (now with 100% fewer broken images)
+## 🔥 My Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=qureshikaif&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Kaif's GitHub stats" />
@@ -80,7 +78,7 @@ I'm a **Full Stack Developer** with 2+ years of shipping real web & mobile apps 
 | **Launchieve** | Marketing site with buttery Framer Motion animations | Next.js · Framer Motion | [Live](https://launchieve.com) |
 | **ADHD Coach** | Mobile app for ADHD task & habit management | React Native · Node.js | [Code](https://github.com/qureshikaif/adhd-coach-native) |
 
-> 🐈 Want the full nine lives of my work? → **[kaifqureshi.vercel.app](https://kaifqureshi.vercel.app)**
+> Want the full story of my work? → **[kaifqureshi.vercel.app](https://kaifqureshi.vercel.app)**
 
 ---
 
@@ -92,12 +90,6 @@ I'm a **Full Stack Developer** with 2+ years of shipping real web & mobile apps 
   <a href="mailto:kaifqureshi.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
----
-
 <p align="center">
-  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="220" alt="A cat typing code, presumably better than me" />
-</p>
-
-<p align="center">
-  <em>Thanks for scrolling all the way down here.<br/>My cat says hi. 🐾 Now go touch some grass (or star a repo).</em>
+  <em>Thanks for scrolling all the way down here. Now go star a repo (the cat in my pic insists). 🐾</em>
 </p>
