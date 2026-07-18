@@ -25,7 +25,7 @@ I'm a **Full Stack Developer** with 2+ years of shipping real web & mobile apps 
 - 🌱 Living in the **Next.js / MERN / React Native (Expo)** ecosystem
 - 📫 Reach me: **[kaifqureshi.dev@gmail.com](mailto:kaifqureshi.dev@gmail.com)**
 - 🎵 Can't go a single day without music
-- ⚡ Fun fact: I picked a cat as my profile pic and have zero regrets
+- 🐱 Certified cat lover (they debug my code by sitting on the keyboard)
 
 ---
 
@@ -72,7 +72,7 @@ I'm a **Full Stack Developer** with 2+ years of shipping real web & mobile apps 
 
 | Project | What it is | Tech | Where it lives |
 | --- | --- | --- | --- |
-| **Beam Fitness** | Cross-platform fitness app (shipped to real humans) | React Native · Expo | [Google Play](https://play.google.com/store/apps/details?id=com.beamfitness.app) |
+| **Beam Fitness** | Cross-platform fitness app | React Native · Expo | [Google Play](https://play.google.com/store/apps/details?id=com.beamfitness.app) |
 | **MuzzGen** | Social app for Muslims — AI assistant, prayer times, Hijri calendar | React Native · Expo | [Google Play](https://play.google.com/store/apps/details?id=com.MuzzGen&hl=en) |
 | **SF Business Solutions** | Consultancy website, fast & SEO-friendly | Next.js · Shadcn UI | [Live](https://sfbusinesssolutions.com) |
 | **Launchieve** | Marketing site with buttery Framer Motion animations | Next.js · Framer Motion | [Live](https://launchieve.com) |
