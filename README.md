@@ -25,7 +25,7 @@ I'm a **Full Stack Developer** with 2+ years of shipping real web & mobile apps 
 - 🌱 Living in the **Next.js / MERN / React Native (Expo)** ecosystem
 - 📫 Reach me: **[kaifqureshi.dev@gmail.com](mailto:kaifqureshi.dev@gmail.com)**
 - 🎵 Can't go a single day without music
-- 🐱 Certified cat lover (they debug my code by sitting on the keyboard)
+- 🐱 Certified cat lover
 
 ---
 
@@ -91,5 +91,5 @@ I'm a **Full Stack Developer** with 2+ years of shipping real web & mobile apps 
 </p>
 
 <p align="center">
-  <em>Thanks for scrolling all the way down here. Now go star a repo (the cat in my pic insists). 🐾</em>
+  <em>Thanks for scrolling all the way down here. Now go star a repo :D 🐾</em>
 </p>
