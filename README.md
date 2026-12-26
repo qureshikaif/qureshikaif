@@ -18,7 +18,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full Stack Developer** with 2+ years of shipping real web & mobile apps that live on the **App Store** and **Google Play** — not just on my localhost.
+I'm a **Full Stack Developer** with 3+ years of shipping real web & mobile apps that live on the **App Store** and **Google Play** — not just on my localhost.
 
 - 🧑‍💻 Currently building full-stack things at **Zenithflow Tech**
 - 🤖 Big on **AI automation** — Claude Code plugins & Mastra workflows that build websites so I don't have to
