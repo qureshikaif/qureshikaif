@@ -33,6 +33,10 @@ It's early and the code is private for now.
 
 The rest are on [my portfolio](https://kaifqureshi.vercel.app).
 
+### Open source
+
+- **[Plees Tracker](https://github.com/vmiklos/plees-tracker)** is a sleep tracker for Android. I added its [bedtime and wakeup reminders](https://github.com/vmiklos/plees-tracker/pull/534). Kotlin.
+
 ### What I use
 
 TypeScript first. React and Next.js on the web, React Native and Expo on phones, Node and Express behind them. Data goes in PostgreSQL, MongoDB, Supabase or Firebase, depending on the project.
