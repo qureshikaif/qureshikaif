@@ -1,95 +1,50 @@
-<h1 align="center">Hi there 👋, I'm Kaif Qureshi</h1>
-
-<p align="center">
-  <em>Full Stack Developer · Building scalable web & mobile applications with React, Next.js & React Native</em>
-</p>
-
-<p align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;React+%C2%B7+Next.js+%C2%B7+React+Native+%C2%B7+Node.js;Powered+by+coffee%2C+music+%26+questionable+sleep;git+push+--force+(just+kidding...+mostly)" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=qureshikaif&color=blueviolet&style=flat-square&label=Profile+views" alt="Profile views" />
-</p>
-
----
-
-## 👨‍💻 About Me
-
-I'm a **Full Stack Developer** with 3+ years of shipping real web & mobile apps that live on the **App Store** and **Google Play** — not just on my localhost.
-
-- 🧑‍💻 Currently building full-stack things at **Zenithflow Tech**
-- 🤖 Big on **AI automation** — Claude Code plugins & Mastra workflows that build websites so I don't have to
-- 🌱 Living in the **Next.js / MERN / React Native (Expo)** ecosystem
-- 📫 Reach me: **[kaifqureshi.dev@gmail.com](mailto:kaifqureshi.dev@gmail.com)**
-- 🎵 Can't go a single day without music
-- 🐱 Certified cat lover
-
----
-
-## 🛠️ Languages & Tools
-
-![TypeScript](https://img.shields.io/badge/-TypeScript-000?style=flat&logo=TypeScript)
-![JavaScript](https://img.shields.io/badge/-JavaScript-000?style=flat&logo=JavaScript)
-![React](https://img.shields.io/badge/-React-000?style=flat&logo=React)
-![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat&logo=Next.js)
-![React Native](https://img.shields.io/badge/-React%20Native-000?style=flat&logo=React)
-![Expo](https://img.shields.io/badge/-Expo-000?style=flat&logo=Expo)
-![Node.js](https://img.shields.io/badge/-Node.js-000?style=flat&logo=Node.js)
-![Express](https://img.shields.io/badge/-Express-000?style=flat&logo=Express)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-000?style=flat&logo=PostgreSQL)
-![MongoDB](https://img.shields.io/badge/-MongoDB-000?style=flat&logo=MongoDB)
-![Supabase](https://img.shields.io/badge/-Supabase-000?style=flat&logo=Supabase)
-![Firebase](https://img.shields.io/badge/-Firebase-000?style=flat&logo=Firebase)
-![Git](https://img.shields.io/badge/-Git-000?style=flat&logo=Git)
-
----
-
-## 🔥 My Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=qureshikaif&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Kaif's GitHub stats" />
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=qureshikaif&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=qureshikaif&theme=radical&hide_border=true" alt="GitHub streak" />
-</p>
-
 <!--
-  Heads up: the official github-readme-stats.vercel.app instance is currently
-  DEPLOYMENT_PAUSED (503), which is why the old cards were broken.
-  These point to a working community mirror instead. If it ever dies too,
-  the permanent fix is deploying your own instance:
-  https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own-vercel-instance
+        /\_/\
+       ( o.o )   You read the source. The cat respects that.
+        > ^ <    Email me with the subject "the cat sent me" and I'll know.
 -->
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cat-asleep.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cat-awake.svg">
+  <img src="./assets/cat-awake.svg" width="100%" alt="Kaif Qureshi, and a cat">
+</picture>
 
-## 🚀 Featured Projects
+I'm a full stack developer in Karachi. For 3+ years I've been building web and mobile apps, and some of them are on the App Store and Google Play, where strangers get to have opinions about them.
 
-| Project | What it is | Tech | Where it lives |
-| --- | --- | --- | --- |
-| **Beam Fitness** | Cross-platform fitness app | React Native · Expo | [Google Play](https://play.google.com/store/apps/details?id=com.beamfitness.app) |
-| **MuzzGen** | Social app for Muslims — AI assistant, prayer times, Hijri calendar | React Native · Expo | [Google Play](https://play.google.com/store/apps/details?id=com.MuzzGen&hl=en) |
-| **SF Business Solutions** | Consultancy website, fast & SEO-friendly | Next.js · Shadcn UI | [Live](https://sfbusinesssolutions.com) |
-| **Launchieve** | Marketing site with buttery Framer Motion animations | Next.js · Framer Motion | [Live](https://launchieve.com) |
-| **ADHD Coach** | Mobile app for ADHD task & habit management | React Native · Node.js | [Code](https://github.com/qureshikaif/adhd-coach-native) |
+These days I'm at **Zenithflow Tech**. I also build Claude Code plugins and Mastra workflows that make websites, so I don't have to.
 
-> Want the full story of my work? → **[kaifqureshi.vercel.app](https://kaifqureshi.vercel.app)**
+### Things I've worked on
 
----
+**[Beam Fitness](https://play.google.com/store/apps/details?id=com.beamfitness.app)** is a fitness app for iOS and Android. React Native, Expo.
 
-## 🤝 Connect with Me
+**[MuzzGen](https://play.google.com/store/apps/details?id=com.MuzzGen)** is a social app for Muslims, with an AI assistant, prayer times and a Hijri calendar. React Native, Expo.
 
-<p align="left">
-  <a href="https://kaifqureshi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-34D058?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/mohammad-kaif-qureshi-77052a1a5/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:kaifqureshi.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+**[Launchieve](https://launchieve.com)** is a marketing site with a lot of Framer Motion in it. Next.js.
 
-<p align="center">
-  <em>Thanks for scrolling all the way down here. Now go star a repo :D 🐾</em>
-</p>
+**[SF Business Solutions](https://sfbusinesssolutions.com)** is a consultancy's website. Next.js, shadcn/ui.
+
+**[ADHD Coach](https://github.com/qureshikaif/adhd-coach-native)** helps people with ADHD keep up with tasks and habits. React Native, Node.js. The code is open.
+
+The rest are on [my portfolio](https://kaifqureshi.vercel.app). It also has Snake on the homepage.
+
+### What I use
+
+TypeScript for nearly everything. React and Next.js on the web, React Native and Expo on phones, Node and Express behind them. Data goes in PostgreSQL, MongoDB, Supabase or Firebase, depending on the project.
+
+### Less useful facts
+
+- I won Code in the Dark at my university, where you rebuild a web page without ever previewing it.
+- A teammate and I took third place at a hackathon with [a tool that catches data being smuggled out through DNS](https://github.com/qureshikaif/sofstica-hackathon-2026-dns). We had 48 hours.
+- I haven't gone a day without music. Neither has the cat.
+- The cat follows your GitHub theme. Light mode wakes it up, and then it misbehaves.
+
+<details>
+<summary><code>git push --force</code></summary>
+<br>
+
+Just kidding. Mostly.
+
+</details>
+
+[kaifqureshi.dev@gmail.com](mailto:kaifqureshi.dev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohammad-kaif-qureshi-77052a1a5/) · [Portfolio](https://kaifqureshi.vercel.app)
