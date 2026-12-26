@@ -27,7 +27,6 @@ It's early and the code is private for now.
 ### Things I've worked on
 
 - **[Beam Fitness](https://play.google.com/store/apps/details?id=com.beamfitness.app)** is a fitness app for iOS and Android. React Native, Expo.
-- **[MuzzGen](https://play.google.com/store/apps/details?id=com.MuzzGen)** is a social app for Muslims, with an AI assistant, prayer times and a Hijri calendar. React Native, Expo.
 - **[Launchieve](https://launchieve.com)** is a marketing site with a lot of Framer Motion in it. Next.js.
 - **[SF Business Solutions](https://sfbusinesssolutions.com)** is a consultancy's website. Next.js, shadcn/ui.
 - **[ADHD Coach](https://github.com/qureshikaif/adhd-coach-native)** helps people with ADHD keep up with tasks and habits. React Native, Node.js. The code is open.
