@@ -4,6 +4,8 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 const LOGIN = "qureshikaif";
 const FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif";
+// Sized for the README on a desktop; larger when the image is shrunk to a phone.
+const TEXT_SIZE = "text{font-size:17px}@media (max-width:600px){text{font-size:25px}}";
 const THEMES = {
   light: { text: "#59636e", levels: ["#ebedf0", "#bfdbfe", "#7cb0fb", "#3b82f6", "#1d4ed8"] },
   dark: { text: "#9198a1", levels: ["#161b22", "#1e3a5f", "#1d4ed8", "#3b82f6", "#93c5fd"] },
@@ -102,6 +104,7 @@ const drawSnake = ({ text, levels }) => {
   }).reverse().join("");
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" role="img" aria-label="A snake eating ${totalContributions} contributions">
 <style>
+${TEXT_SIZE}
 .c{animation:${duration} linear infinite}
 .s{animation:move ${duration} linear infinite backwards}
 @keyframes move{${moves}100%{transform:${place(path[0])}}}
@@ -109,7 +112,7 @@ ${css}
 @media (prefers-reduced-motion:reduce){.c,.s{animation:none}}
 </style>
 <g transform="translate(${left} 24)">${grid}${snake}</g>
-<text x="${left}" y="188" font-family="${FONT}" font-size="20" fill="${text}">${totalContributions} contributions in the last year</text>
+<text x="${left}" y="188" font-family="${FONT}" fill="${text}">${totalContributions} contributions in the last year</text>
 </svg>
 `;
 };
@@ -145,13 +148,14 @@ const drawLanguages = ({ text }) => {
     .join("");
   const legend = languages
     .map(({ name, share }, i) => {
-      const [cx, cy] = [(i % 3) * (width / 3), 56 + Math.floor(i / 3) * 38];
-      return `<circle cx="${cx + 7}" cy="${cy - 8}" r="7" fill="${COLORS[i]}"/><text x="${cx + 24}" y="${cy}">${name} ${(share * 100).toFixed(1)}%</text>`;
+      const [cx, cy] = [(i % 3) * (width / 3), 48 + Math.floor(i / 3) * 32];
+      return `<circle cx="${cx + 6}" cy="${cy - 6}" r="6" fill="${COLORS[i]}"/><text x="${cx + 20}" y="${cy}">${name} ${(share * 100).toFixed(1)}%</text>`;
     })
     .join("");
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 126" role="img" aria-label="${languages.map(({ name, share }) => `${name} ${(share * 100).toFixed(1)}%`).join(", ")}">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 108" role="img" aria-label="${languages.map(({ name, share }) => `${name} ${(share * 100).toFixed(1)}%`).join(", ")}">
+<style>${TEXT_SIZE}</style>
 <clipPath id="r"><rect width="${width - 3}" height="16" rx="8"/></clipPath>
-<g transform="translate(${left} 20)" font-family="${FONT}" font-size="24" fill="${text}"><g clip-path="url(#r)">${bar}</g>${legend}</g>
+<g transform="translate(${left} 20)" font-family="${FONT}" fill="${text}"><g clip-path="url(#r)">${bar}</g>${legend}</g>
 </svg>
 `;
 };
